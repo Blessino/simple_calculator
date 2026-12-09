@@ -11,3 +11,11 @@ def subtract(a, b):
 # multiply two number
 def multiplication(a, b):
     return a * b
+
+
+# divides two number
+def divide(a, b):
+    if b == 0:
+        return "cannot divide by zero"
+
+    return a / b
