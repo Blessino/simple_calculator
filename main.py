@@ -41,3 +41,8 @@ match operation:
         result = multiplication(first_number, second_number)
     case "/":
         result = divide(first_number, second_number)
+
+
+# display only it is a main file
+if __name__ == "__main__":
+    print("your result is: ", result)
