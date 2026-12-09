@@ -19,3 +19,13 @@ def divide(a, b):
         return "cannot divide by zero"
 
     return a / b
+
+
+# enter number for operation
+first_number = float(input("Enter the first number:    "))
+second_number = float(input("Enter the second number:    "))
+
+# select operation for number
+operation = input(
+    "enter + for add, enter - for subtraction, enter * for multiplication and "
+    "enter / for division:    ")
