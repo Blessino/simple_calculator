@@ -29,3 +29,15 @@ second_number = float(input("Enter the second number:    "))
 operation = input(
     "enter + for add, enter - for subtraction, enter * for multiplication and "
     "enter / for division:    ")
+
+
+# operation as user input
+match operation:
+    case "+":
+        result = add(first_number, second_number)
+    case "-":
+        result = subtract(first_number, second_number)
+    case "*":
+        result = multiplication(first_number, second_number)
+    case "/":
+        result = divide(first_number, second_number)
